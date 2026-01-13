@@ -1,0 +1,32 @@
+<section class="min-h-screen bg-slate-100 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-4xl font-bold text-gray-900 mb-12">
+      Upcoming Events
+    </h2>
+
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+      <div
+        *ngFor="let event of events"
+        class="bg-white rounded-2xl p-8 shadow hover:shadow-xl transition"
+      >
+        <h3 class="text-xl font-semibold text-blue-600 mb-4">
+          {{ event.title }}
+        </h3>
+
+        <div class="space-y-3 text-gray-600 text-sm">
+          <p class="flex items-center gap-3">
+            <span class="text-lg">📅</span>
+            {{ event.date }}
+          </p>
+
+          <p class="flex items-center gap-3">
+            <span class="text-lg">📍</span>
+            {{ event.location }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
